@@ -1,0 +1,123 @@
+.tech-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+.tech-category-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--color-secondary);
+  margin-bottom: 22px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tech-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 26px 22px;
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-card);
+}
+
+.tech-logo-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+
+.tech-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.invert-logo {
+  filter: invert(1);
+}
+
+.tech-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.tech-card p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.mern-why-card {
+  margin-top: 64px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-secondary);
+  border-radius: var(--radius-lg);
+  padding: 40px 36px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.mern-why-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background-color: var(--color-secondary-muted);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mern-why-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  margin-bottom: 14px;
+}
+
+.mern-why-card p {
+  color: var(--color-text-muted);
+  max-width: 780px;
+  margin: 0 auto;
+  font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mern-why-card {
+    padding: 28px 20px;
+  }
+}
